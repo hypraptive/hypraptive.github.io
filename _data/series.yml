@@ -4,4 +4,4 @@
 #   series_order: 1
 bearcam-companion:
   title: BearCam Companion
-  description: Building the BearCam Companion app.
+  description: Building the BearCam Companion app with AWS Amplify, React and Amazon Rekognition.

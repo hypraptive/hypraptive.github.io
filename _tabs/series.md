@@ -1,6 +1,4 @@
 ---
-# Hidden until the first post has `series` in its front matter. Change to `published: true` to show it.
-published: false
 layout: page
 title: Series
 icon: fas fa-layer-group
