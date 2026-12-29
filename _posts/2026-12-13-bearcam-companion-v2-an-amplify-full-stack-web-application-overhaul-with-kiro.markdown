@@ -6,7 +6,6 @@ date: 2026-12-13 12:00:00
 excerpt: "Refactoring our brown bear identification workflow with modern tools and agentic development."
 categories: ["BearID Project", "BearCam Companion v2"]
 tags: [aws-heroes, amplify, kiro]
-canonical_url: "https://builder.aws.com/content/2r0WpWYUv1NyX61K5RwKNRpEPqZ/bearcam-companion-v2-an-amplify-full-stack-web-application-overhaul-with-kiro"
 series: bearcam-companion-v2
 series_order: 1
 ---
