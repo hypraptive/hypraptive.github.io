@@ -54,14 +54,16 @@ I pushed the branch, switched the Pages source to GitHub Actions, and Kiro merge
 {% raw %}
 With the new site live, I wanted my other writing here too. I had 19 posts on dev.to, most of them about BearCam Companion, and two new articles on AWS Builder Center. I asked Kiro to import all of them except one dev.to post that I chose to leave out. That made 20 imported posts.
 
-**dev.to.** dev.to has a public API, so Kiro wrote a script that fetched each post's Markdown and wrote a Jekyll post with the original date, title, description and tags. It also downloaded more than 100 images into the repository, so the posts no longer depend on dev.to's servers. A few things needed special handling:
+#### dev.to
+dev.to has a public API, so Kiro wrote a script that fetched each post's Markdown and wrote a Jekyll post with the original date, title, description and tags. It also downloaded more than 100 images into the repository, so the posts no longer depend on dev.to's servers. A few things needed special handling:
 
 * Jekyll runs anything inside `{{ }}` or `{% %}`. My React code samples and dev.to's own `{% embed %}` and `{% twitter %}` tags would have broken the build. Kiro wrapped each post body in a `{% raw %}` block, turned the YouTube embeds into Chirpy's video include, and turned the tweets into links.
 * Links between my posts now point to the copies on this blog.
 * The nine original BearCam Companion posts became a series, using the feature from the port. Other posts got categories such as Talks and Interviews and Generative AI.
 * I first planned to make this blog the canonical home of the BearCam Companion posts, then changed my mind. Each imported post now has a `canonical_url` pointing to the original on dev.to. Three posts that started on Medium point to Medium.
 
-**AWS Builder Center.** The two BearCam Companion v2 articles live on Builder Center. Its article list is built with JavaScript, so Kiro could not list my posts from the profile page, and I gave it the two article URLs. It could read the articles, but the text came back without headings, links or code. It found that the page HTML kept the structure and started on a converter. Then I offered to paste the Markdown from the editor, which was simpler. The paste had its own flaws: blank lines between every line of the code block, and stray spaces. Kiro rebuilt the code block from the page HTML and compared it with the original line by line. For these two posts, this blog is the canonical copy, and I'll try to set the canonical link on Builder Center to match.
+#### AWS Builder Center
+The two BearCam Companion v2 articles live on Builder Center. Its article list is built with JavaScript, so Kiro could not list my posts from the profile page, and I gave it the two article URLs. It could read the articles, but the text came back without headings, links or code. It found that the page HTML kept the structure and started on a converter. Then I offered to paste the Markdown from the editor, which was simpler. The paste had its own flaws: blank lines between every line of the code block, and stray spaces. Kiro rebuilt the code block from the page HTML and compared it with the original line by line. For these two posts, this blog is the canonical copy, and I set the canonical link on Builder Center to match.
 
 Checking turned up a few mistakes along the way. Kiro first told me the BearCam Companion series had 11 posts, and it has 9. Converting the dev.to timestamps to Pacific time moved some dates back a day, so I used the dates dev.to shows. The Llama on Graviton post mentioned a banner image that I had not imported, so I added the banner with a caption.
 {% endraw %}
