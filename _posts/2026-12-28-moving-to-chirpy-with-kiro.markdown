@@ -32,7 +32,7 @@ Kiro did the port on a new branch so the live site stayed untouched. It started 
 
 * Kept the old post URLs, such as `/2017/01/03/deep-learning.html`, so existing links still work.
 * Moved the About and BearID Project pages into Chirpy's sidebar tabs.
-* Added a way to mark posts as a series, using `series` and `series_order` in the front matter. Each post in a series shows a list of its parts with links to the previous and next ones. I plan to use it for the BearCam Companion posts.
+* Added a way to mark posts as a series, using `series` and `series_order` in the front matter. Each post in a series shows a list of its parts with links to the previous and next ones. I have since used it for the BearCam Companion posts.
 * Added a disclaimer to the right sidebar, replaced the Twitter link with LinkedIn, and made favicons from the hypraptive logo.
 * Added categories to all 32 posts, and tags to some of them.
 * Removed Disqus, which had mostly brought junk comments. Comments are off for now.
@@ -50,7 +50,27 @@ The lesson for me was to ask for a look at the result, not only for a passing te
 ### Going live
 I pushed the branch, switched the Pages source to GitHub Actions, and Kiro merged it. The deploy workflow built and published the site. The last steps were the custom domain and the DNS records in Cloudflare, plus the HTTPS certificate that GitHub issues after the domain check.
 
+### Importing my other posts
+{% raw %}
+With the new site live, I wanted my other writing here too. I had 19 posts on dev.to, most of them about BearCam Companion, and two new articles on AWS Builder Center. I asked Kiro to import all of them except one dev.to post that I chose to leave out. That made 20 imported posts.
+
+**dev.to.** dev.to has a public API, so Kiro wrote a script that fetched each post's Markdown and wrote a Jekyll post with the original date, title, description and tags. It also downloaded more than 100 images into the repository, so the posts no longer depend on dev.to's servers. A few things needed special handling:
+
+* Jekyll runs anything inside `{{ }}` or `{% %}`. My React code samples and dev.to's own `{% embed %}` and `{% twitter %}` tags would have broken the build. Kiro wrapped each post body in a `{% raw %}` block, turned the YouTube embeds into Chirpy's video include, and turned the tweets into links.
+* Links between my posts now point to the copies on this blog.
+* The nine original BearCam Companion posts became a series, using the feature from the port. Other posts got categories such as Talks and Interviews and Generative AI.
+* I first planned to make this blog the canonical home of the BearCam Companion posts, then changed my mind. Each imported post now has a `canonical_url` pointing to the original on dev.to. Three posts that started on Medium point to Medium.
+
+**AWS Builder Center.** The two BearCam Companion v2 articles live on Builder Center. Its article list is built with JavaScript, so Kiro could not list my posts from the profile page, and I gave it the two article URLs. It could read the articles, but the text came back without headings, links or code. It found that the page HTML kept the structure and started on a converter. Then I offered to paste the Markdown from the editor, which was simpler. The paste had its own flaws: blank lines between every line of the code block, and stray spaces. Kiro rebuilt the code block from the page HTML and compared it with the original line by line. For these two posts, this blog is the canonical copy, and I'll try to set the canonical link on Builder Center to match.
+
+Checking turned up a few mistakes along the way. Kiro first told me the BearCam Companion series had 11 posts, and it has 9. Converting the dev.to timestamps to Pacific time moved some dates back a day, so I used the dates dev.to shows. The Llama on Graviton post mentioned a banner image that I had not imported, so I added the banner with a caption.
+{% endraw %}
+
 ### How it went with Kiro
-I made the decisions: which theme, which hosting, what to keep, what the pages should look like. Kiro did the comparison, the research, the porting and the checking, and it told me when it was unsure, for example about Amplify Gen 3. It also needed corrections, as the two problems above show. The whole move took one long conversation, and the work is saved as ordinary commits in the repository.
+I made the decisions: which theme, which hosting, what to keep, what the pages should look like, and later which copy of each imported post is the canonical one. Kiro did the comparison, the research, the porting, the importing and the checking, and it told me when it was unsure, for example about Amplify Gen 3. It also needed corrections, as the problems above show, and it miscounted a series by two posts.
+
+Three things stood out from the importing. Each import was a script, so the 20 posts and more than 100 images were converted the same way. Checks that looked at the result, such as screenshots, page counts and a line-by-line comparison of a code block, found problems that the link check missed. And Kiro was weakest at pulling clean content out of a web page. When I pasted the Markdown myself, the result was better than the conversion it was building.
+
+The whole job, the move and the imports, took one long conversation, and the work is saved as ordinary commits in the repository.
 
 If you have a Jekyll blog that is due for an update, Chirpy is worth a look and Kiro can do the work!
