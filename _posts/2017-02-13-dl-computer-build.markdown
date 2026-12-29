@@ -31,7 +31,7 @@ You can see the [Hypraptive ML #1 Part List on PCPartPicker](https://pcpartpicke
 
 ## Hardware Build
 
-![A Lot of Boxes](/assets/dl-computer-build/in-the-box.jpg){:align="left" style="margin-right:20px; margin-bottom:0px;"} We have been using laptops exclusively for quite a few years. When all the boxes arrived, we were a little daunted by the thought of putting it together. We decided to check out some videos showing computer builds.
+![A Lot of Boxes](/assets/dl-computer-build/in-the-box.jpg){: .left } We have been using laptops exclusively for quite a few years. When all the boxes arrived, we were a little daunted by the thought of putting it together. We decided to check out some videos showing computer builds.
 
 Fortunately, we found a video from PCParkPicker that was almost exactly the same part list we were using: [$1000 Gaming PC - Intel i5-6500 / GeForce GTX 1070](https://www.youtube.com/watch?v=bHF2eEnXP6I). After watching it once all the way through, we simply followed it step by step, pausing the video each time we needed to do something.
 
@@ -75,13 +75,13 @@ In the BIOS, under the *Advanced* tab, we selected the *Integrated Graphics Conf
 
 ### Ubuntu Bootable USB Stick
 
-![Booting Ubuntu Live USB](/assets/dl-computer-build/ubuntu-live-usb.jpg){:align="right" style="margin-right:20px; margin-bottom:0px;"} We plan to run [Ubuntu](https://www.ubuntu.com/) on this machine. The easiest way to get a new computer running Ubuntu is with a bootable USB stick. We already had a 2GB USB stick. We downloaded [Ubuntu 16.04 for Desktop](https://www.ubuntu.com/download/desktop) and followed [these instructions for Mac OS](https://www.ubuntu.com/download/desktop/create-a-usb-stick-on-macos) to make the bootable USB stick using [UNetbootin](http://unetbootin.github.io/). There are different methods for making the stick on other operating systems.
+![Booting Ubuntu Live USB](/assets/dl-computer-build/ubuntu-live-usb.jpg){: .right } We plan to run [Ubuntu](https://www.ubuntu.com/) on this machine. The easiest way to get a new computer running Ubuntu is with a bootable USB stick. We already had a 2GB USB stick. We downloaded [Ubuntu 16.04 for Desktop](https://www.ubuntu.com/download/desktop) and followed [these instructions for Mac OS](https://www.ubuntu.com/download/desktop/create-a-usb-stick-on-macos) to make the bootable USB stick using [UNetbootin](http://unetbootin.github.io/). There are different methods for making the stick on other operating systems.
 
 Once the bootable USB stick was ready, we plugged it in to a free USB port on the computer and reboot. During boot up, you will have a few options, including install Ubuntu or boot to the desktop. We chose the latter and got to the desktop screen successfully. Eventually from the desktop we double-clicked the icon to install Ubuntu.
 
 ## Next Steps
 
-![ML #1 Otis](/assets/dl-computer-build/otis-computer.jpg){:align="left" style="margin-right:20px; margin-bottom:0px;"} Now we have our first deep learning computer ready to go. While installing Ubuntu, we were prompted for a name. In honor of our favorite bear from Brooks Falls, we dubbed our new computer *Otis*. We even gave the case a bit of a makeover for the occasion (pictured on left).
+![ML #1 Otis](/assets/dl-computer-build/otis-computer.jpg){: .left } Now we have our first deep learning computer ready to go. While installing Ubuntu, we were prompted for a name. In honor of our favorite bear from Brooks Falls, we dubbed our new computer *Otis*. We even gave the case a bit of a makeover for the occasion (pictured on left).
 
 The new computer with the GPU should make our deep learning tasks run much faster. We still need to install all the necessary software, then we can get back on track with the project.
 

@@ -59,7 +59,7 @@ Now it's time to train the model. Click the green "Train" button. In this case I
 
 You can see that even with less than 1 minute of training we are getting >80% on precision, recall and AP. By default, these numbers are shown using a "Probability Threshold" of 50%. There is a slider at the top of the left-hand pane which you can use to vary the threshold.
 
-![Custom Vision Performance Per Tag](/assets/ai-for-earth/id-test-perf-details.png){:align="right" style="margin-right:0px; margin-bottom:0px; width:480px;"} Beneath the general results you can find the "Performance Per Tag" (see image to right). Notice a warning icon by the "Image count" heading. Mousing over the  icon brings up a message stating:
+![Custom Vision Performance Per Tag](/assets/ai-for-earth/id-test-perf-details.png){: .right w="480" } Beneath the general results you can find the "Performance Per Tag" (see image to right). Notice a warning icon by the "Image count" heading. Mousing over the  icon brings up a message stating:
 
 > Unbalanced data detected. The distribution of images per tag should be uniform to ensure model performance.
 

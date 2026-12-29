@@ -24,7 +24,7 @@ It can also be difficult to gauge a bear’s size with little or no frame of ref
 
 #### Claws and Fur
 
-![White Claws - 477 Sara](/assets/bear-necessities/claws.png){:align="left" style="margin-right:20px; margin-bottom:0px;"} Most of Katmai’s bears have dark claws, but a few have lighter tan-tipped claws and some even have white claws (like **477 Sara** in the image to the left).
+![White Claws - 477 Sara](/assets/bear-necessities/claws.png){: .left } Most of Katmai’s bears have dark claws, but a few have lighter tan-tipped claws and some even have white claws (like **477 Sara** in the image to the left).
 
 The color of a bear’s fur or coat and the pattern it is shed is somewhat consistent from year to year, but it is important to place fur color within the context of the season and the bear’s relative age. A bear’s coat generally darkens as it grows from a cub into an adult bear. It also typically darkens from late summer to fall. A blondish bear in July may become dark brown by September.
 
@@ -32,12 +32,12 @@ Almost every bear carries a unique suite of scars and/or wounds. These are very 
 wounds heal and a bear’s new fall coat can hide scars. Be mindful that not all bears can be identified from scars and wounds alone.
 
 #### Ears and Face
-![Distinctive Ears - 128 Grazer](/assets/bear-necessities/ears.png){:align="left" style="margin-right:20px; margin-bottom:0px;"} Bear ears come in a variety of colors, shapes, and sizes. Note if a bear’s ears are large or small, triangular or oval, upright or flopped over. Some bears are even missing all or part of an ear. Generally speaking, the ears on adults are more widely spaced than cubs and subadult bears. Some bears also have very light colored ears, even in the fall (**128 Grazer**, pictured at left, has distinctive, light colored ears).
+![Distinctive Ears - 128 Grazer](/assets/bear-necessities/ears.png){: .left } Bear ears come in a variety of colors, shapes, and sizes. Note if a bear’s ears are large or small, triangular or oval, upright or flopped over. Some bears are even missing all or part of an ear. Generally speaking, the ears on adults are more widely spaced than cubs and subadult bears. Some bears also have very light colored ears, even in the fall (**128 Grazer**, pictured at left, has distinctive, light colored ears).
 
 Brown bears typically have dished-shaped faces (i.e. wide with a prominent brow ridge). Like humans though, each bear’s face is unique. Look closely at a bear’s face to note the shape of its muzzle and the relative position of its eyes.
 
 #### Behaviors
-![Fishing - 747](/assets/bear-necessities/fishing.png){:align="left" style="margin-right:20px; margin-bottom:0px;"} There are behaviors that all bears share, but not all bears do the same things in the same way. Some are aggressive towards other bears. They show other bears how dominant they are (the bear to the left, **747**, is one of the more dominant bears). Others avoid confrontation and are more subordinate. Some bears are tolerant of people and others will avoid people at almost all costs. These behavioral characteristics are important differences between each bear.
+![Fishing - 747](/assets/bear-necessities/fishing.png){: .left } There are behaviors that all bears share, but not all bears do the same things in the same way. Some are aggressive towards other bears. They show other bears how dominant they are (the bear to the left, **747**, is one of the more dominant bears). Others avoid confrontation and are more subordinate. Some bears are tolerant of people and others will avoid people at almost all costs. These behavioral characteristics are important differences between each bear.
 
 Bears have an instinct to eat high calorie foods like salmon, but fishing is a learned behavior. Not all bears fish in the same way or in the same places. This offers great insight into their individuality.
 

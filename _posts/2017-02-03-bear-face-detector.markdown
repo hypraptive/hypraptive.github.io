@@ -48,7 +48,7 @@ Now that we have a basic training set, we can start training our detector. The c
 ./train_object_detector -tv [target.xml]
 ```
 
-![dlib FHOG Image](/assets/bear-face-detector/bear-fhog.png){:align="right" style="margin-right:20px; margin-bottom:0px;"} Our training ran for 102 iterations. The model is saved to the file object_detector.svm. The model is automatically tested on the training data. We got a *precision* of 1.00, but a *recall* of only 0.43. A visualization of the HOG model captured by this training can be seen in the image to the right. You will see the visualization when you run the detector. Our's is pretty clearly a bear!
+![dlib FHOG Image](/assets/bear-face-detector/bear-fhog.png){: .right } Our training ran for 102 iterations. The model is saved to the file object_detector.svm. The model is automatically tested on the training data. We got a *precision* of 1.00, but a *recall* of only 0.43. A visualization of the HOG model captured by this training can be seen in the image to the right. You will see the visualization when you run the detector. Our's is pretty clearly a bear!
 
 ### Detecting Bears
 

@@ -23,7 +23,7 @@ The aim for the BearID Project is for it to be used by non-computer scientists, 
 
 ## Enter Docker
 
-![Docker Logo](/assets/bearid-to-go/Moby-logo.png){:align="left" style="margin-right:20px; margin-bottom:0px;"} [Docker](https://www.docker.com/) is a set of services that utilizes virtualization to deliver software in containers. A Docker container is a virtual machine that can run within the Docker Engine across a number of supported host operating systems. Everything needed to run inside the container is delivered as a Docker image. The Docker image includes the operating system, libraries and application. Once you have an image, to can run it on top of any host operating system that supports the Docker Engine, including Linux, Windows and macOS. It can run on a local machine or in the cloud. Once we have a docker container, we can run it just about anywhere we need to. So let's get started...
+![Docker Logo](/assets/bearid-to-go/Moby-logo.png){: .left } [Docker](https://www.docker.com/) is a set of services that utilizes virtualization to deliver software in containers. A Docker container is a virtual machine that can run within the Docker Engine across a number of supported host operating systems. Everything needed to run inside the container is delivered as a Docker image. The Docker image includes the operating system, libraries and application. Once you have an image, to can run it on top of any host operating system that supports the Docker Engine, including Linux, Windows and macOS. It can run on a local machine or in the cloud. Once we have a docker container, we can run it just about anywhere we need to. So let's get started...
 
 ## The Dockerfile
 
