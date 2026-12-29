@@ -6,6 +6,7 @@ date: 2026-12-14 12:00:00
 excerpt: "Leveraging the Kiro University Challenge to kickstart the modernization of the BearCam Companion app."
 categories: ["BearID Project", "BearCam Companion v2"]
 tags: [aws-heroes, amplify, kiro]
+canonical_url: "https://builder.aws.com/content/3NS09KfVI1hF27qFlD3kFXnT8Vo/bearcam-companion-v2-the-kiro-university-challenge"
 series: bearcam-companion-v2
 series_order: 2
 ---
