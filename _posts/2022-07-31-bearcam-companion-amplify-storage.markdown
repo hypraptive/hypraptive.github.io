@@ -6,6 +6,7 @@ date: 2022-07-31 12:00:00
 excerpt: "In the Bearcam Companion application I am developing, I have been linking images directly to..."
 categories: ["BearID Project", "BearCam Companion"]
 tags: [aws, amplify, s3, tech4good]
+canonical_url: "https://dev.to/aws-builders/bearcam-companion-amplify-storage-cak"
 series: bearcam-companion
 series_order: 6
 ---

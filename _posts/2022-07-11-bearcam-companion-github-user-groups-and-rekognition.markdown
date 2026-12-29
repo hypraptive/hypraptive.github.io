@@ -6,6 +6,7 @@ date: 2022-07-11 12:00:00
 excerpt: "By the end of my previous post, I had reached a good baseline for the Bearcam Companion app. It was..."
 categories: ["BearID Project", "BearCam Companion"]
 tags: [aws, amplify, rekognition]
+canonical_url: "https://dev.to/aws-builders/bearcam-companion-github-user-groups-and-rekognition-3kdk"
 series: bearcam-companion
 series_order: 5
 ---

@@ -6,6 +6,7 @@ date: 2022-05-23 12:00:00
 excerpt: "I finally had a chance to start working on the Bearcam Companion app over the weekend. I had..."
 categories: ["BearID Project", "BearCam Companion"]
 tags: [aws, beginners, tech4good, machinelearning]
+canonical_url: "https://dev.to/aws-builders/bearcam-companion-amplify-studio-48f6"
 series: bearcam-companion
 series_order: 2
 ---

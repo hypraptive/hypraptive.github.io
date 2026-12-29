@@ -6,6 +6,7 @@ date: 2022-08-23 12:00:00
 excerpt: "I have been making progress on the Bearcam Companion web application. I have implemented most of the..."
 categories: ["BearID Project", "BearCam Companion"]
 tags: [amplify, serverless, machinelearning]
+canonical_url: "https://dev.to/aws-builders/bearcam-companion-my-first-lambda-5931"
 series: bearcam-companion
 series_order: 7
 ---

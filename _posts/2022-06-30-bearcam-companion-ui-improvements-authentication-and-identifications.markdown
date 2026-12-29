@@ -6,6 +6,7 @@ date: 2022-06-30 12:00:00
 excerpt: "In my previous post, I described how I used React and the Amplify CLI to implement an initial..."
 categories: ["BearID Project", "BearCam Companion"]
 tags: [aws, beginners, react, tech4good]
+canonical_url: "https://dev.to/aws-builders/bearcam-companion-ui-improvements-authentication-and-identifications-3h4i"
 series: bearcam-companion
 series_order: 4
 ---

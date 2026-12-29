@@ -6,6 +6,7 @@ date: 2022-04-27 12:00:00
 excerpt: "In my first post as an AWS Community Builder, I laid out my goal for year 1 in the program. It is to..."
 categories: ["BearID Project", "BearCam Companion"]
 tags: [aws, machinelearning, tech4good, beginners]
+canonical_url: "https://dev.to/aws-builders/bearcam-companion-585i"
 series: bearcam-companion
 series_order: 1
 ---

@@ -6,6 +6,7 @@ date: 2022-05-31 12:00:00
 excerpt: "In my last post, I set up the backend for the Bearcam Companion app using AWS Amplify Studio. This..."
 categories: ["BearID Project", "BearCam Companion"]
 tags: [aws, beginners, react, tech4good]
+canonical_url: "https://dev.to/aws-builders/bearcam-companion-amplify-and-react-ok3"
 series: bearcam-companion
 series_order: 3
 ---

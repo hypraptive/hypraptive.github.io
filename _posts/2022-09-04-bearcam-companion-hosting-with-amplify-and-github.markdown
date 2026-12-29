@@ -6,6 +6,7 @@ date: 2022-09-04 12:00:00
 excerpt: "The Bearcam Companion application was pretty much ready to go after my last post on Lambdas. The..."
 categories: ["BearID Project", "BearCam Companion"]
 tags: [amplify, beginners, webdev, github]
+canonical_url: "https://dev.to/aws-builders/bearcam-companion-hosting-with-amplify-and-github-5bpm"
 series: bearcam-companion
 series_order: 8
 ---
