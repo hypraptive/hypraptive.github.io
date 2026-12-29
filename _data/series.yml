@@ -5,3 +5,6 @@
 bearcam-companion:
   title: BearCam Companion
   description: Building the BearCam Companion app with AWS Amplify, React and Amazon Rekognition.
+bearcam-companion-v2:
+  title: BearCam Companion v2
+  description: Rebuilding the BearCam Companion app with AWS Amplify Gen 2, Next.js and Kiro.
