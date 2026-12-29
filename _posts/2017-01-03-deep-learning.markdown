@@ -4,6 +4,7 @@ title:  "Diving into Deep Learning"
 author: Ed
 date:   2017-01-03 17:00:00
 excerpt: "How we got into deep learning."
+categories: ["Deep Learning"]
 ---
 ### Some Background
 

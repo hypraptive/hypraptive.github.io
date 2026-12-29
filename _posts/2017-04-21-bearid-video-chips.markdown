@@ -4,6 +4,8 @@ title:  "Bear Face Chips From Videos"
 author: Ed
 date:   2017-04-21 16:00:00
 excerpt: "Extending the bear face dataset by extracting face chips from videos."
+categories: ["BearID Project", "Data"]
+tags: [datasets]
 ---
 For the past few weeks our main focus has been on building up our image dataset for the brown bears. We have been following up on a few leads, including Katmai National Park, which we think will result in fairly large collections of images and possibly videos. While we're working on getting this content, we extended our `bearchip` software to extract bear face chips from videos.
 

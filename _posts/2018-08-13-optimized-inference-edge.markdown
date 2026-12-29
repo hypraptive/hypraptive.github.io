@@ -4,6 +4,8 @@ title:  "Optimized Inference at the Edge with Intel Workshop"
 author: Ed
 date:   2018-08-13 12:00:00
 excerpt: "Overview of a one-day, hands-on workshop on computer vision workflows using the latest Intel technologies and toolkits."
+categories: ["Cloud & Edge"]
+tags: [intel]
 ---
 
 I attended the [Optimized Inference at the Edge with Intel](https://iotevents.intel.com/CVSunnyvale2018/) workshop on August 9, 2018 at the [Plug and Play Tech Center](https://www.plugandplaytechcenter.com/) in Sunnyvale, CA. It was a one-day, hands-on workshop on computer vision workflows using the latest Intel technologies and toolkits. The main focus of the workshop was Intel's [Open Visual Inference & Neural Network Optimization (OpenVINO)](https://software.intel.com/en-us/openvino-toolkit) toolkit. The goal is to learn how to optimize and improve performance with and without external accelerators, as well as utilize tools to help identify the best hardware configuration for your needs.

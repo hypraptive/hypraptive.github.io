@@ -4,6 +4,7 @@ title:  "Guilty Pleasures"
 author: Ed
 date:   2017-01-04 14:00:00
 excerpt: "Turning a guilty pleasure into a deep learning project."
+categories: ["BearID Project", "Background"]
 ---
 My partner and I have a shared guilty pleasure: we love watching wildlife on webcams. We often have a live cam from [Explore](http://explore.org/) streaming on our screens or [Chromecast](https://www.google.com/intl/en_us/chromecast/) to the TV. One of our favorite cams is [Brooks Falls Live Cam](http://explore.org/live-cams/player/brown-bear-salmon-cam-brooks-falls) from [Katmai National Park](https://www.nps.gov/katm), Alaska. In spring and summer, Brooks Falls sees one of the highest concentrations of brown bears in the world. During the [heart of the season](https://www.nps.gov/katm/learn/photosmultimedia/brown-bear-frequently-asked-questions.htm#11), you can sit and watch dozens of bears fishing at the falls:
 

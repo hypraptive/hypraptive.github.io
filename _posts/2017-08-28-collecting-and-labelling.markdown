@@ -4,6 +4,8 @@ title:  "Collecting and Labelling Data"
 author: Ed
 date:   2017-08-28 16:00:00
 excerpt: "Our efforts to collect and label more data."
+categories: ["BearID Project", "Data"]
+tags: [datasets]
 ---
 
 # Collecting More Data

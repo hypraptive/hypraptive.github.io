@@ -4,6 +4,8 @@ title:  "FaceNet for Bears"
 author: Ed
 date:   2017-01-21 16:00:00
 excerpt: "Our plan for a face recognition pipeline for bears inspired by FaceNet."
+categories: ["BearID Project", "Models"]
+tags: [facenet]
 ---
 In the previous post, [Deep Learning in the Wild](/2017/01/13/dl-in-the-wild.html), we uncovered a number of projects working on identifying and recognizing animals in the wild. While nothing we have run across so far seems to fit our needs for brown bears, some of the projects seem promising. However, since one of the key points of this project was to gain experience in deep learning, we decided to attempt to develop our own solution, based on more general computer vision and deep learning tools.
 

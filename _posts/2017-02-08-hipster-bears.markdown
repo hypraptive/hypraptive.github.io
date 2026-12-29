@@ -4,6 +4,8 @@ title:  "Hipster Bears"
 author: Ed
 date:   2017-02-08 16:00:00
 excerpt: "Having fun with dlib's dog hipsterizer example and realizing it just may be just what we need."
+categories: ["BearID Project", "Models"]
+tags: [dlib]
 ---
 In the last post, [Bear Face Detector](/2017/02/03/bear-face-detector.html), we described how we used the [Dlib Toolkit](http://dlib.net/) to train a [Histogram of Oriented Gradients (HOG)](https://en.wikipedia.org/wiki/Histogram_of_oriented_gradients) based detector for bear faces. Having succeeded in training a working bear face detector, we laid out three possible next steps:
 

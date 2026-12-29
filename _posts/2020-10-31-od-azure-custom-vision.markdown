@@ -4,6 +4,8 @@ title:  "Object Detection with Azure Custom Vision"
 author: Ed
 date:   2020-10-31 12:00:00
 excerpt: "Experimenting with Microsoft Azure for the BearID Project through Microsoft's AI for Earth program. Object detection with minimal code using Microsoft Azure Custom Vision SDK."
+categories: ["Cloud & Edge"]
+tags: [azure]
 ---
 **Happy Halloween!**
 

@@ -4,6 +4,8 @@ title:  "Bear (C)hipsterizer"
 author: Ed
 date:   2017-02-24 16:00:00
 excerpt: "Building a bear face chip extractor based on dlib's dog hipsterizer example."
+categories: ["BearID Project", "Models"]
+tags: [dlib]
 ---
 ![Bear Face Chips](/assets/hipster-bears/images-front-chip.jpg){: figure }
 

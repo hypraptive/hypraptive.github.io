@@ -4,6 +4,8 @@ title:  "Azure Percept Pilot Grant"
 author: Ed
 date:   2021-07-01 12:00:00
 excerpt: "An opportunity to enable BearID on an intelligent IoT device."
+categories: ["Cloud & Edge"]
+tags: [azure]
 ---
 ![Azure Percept DK](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/gldn-HERO-devkit-3000x1682:VP5-1920x720)
 

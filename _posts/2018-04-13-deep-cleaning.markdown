@@ -4,6 +4,8 @@ title:  "Deep Cleaning: It's a real bear!"
 author: Ed
 date:   2018-04-13 12:00:00
 excerpt: "Storing, organizing, labeling and cleaning data for the BearID Project."
+categories: ["BearID Project", "Data"]
+tags: [datasets]
 ---
 
 Managing data for a [deep learning](https://en.wikipedia.org/wiki/Deep_learning) project can be a real bear. For one thing, the datasets tend to be large (as in [big data](https://en.wikipedia.org/wiki/Big_data)). In addition to your dataset, you may also be generating a lot of intermediate data and large neural network weight files. For any deep learning project you need to consider things like storage, organization, labeling and cleaning the dataset. This can be a very time consuming (and not so glamorous) aspect of deep learning projects!

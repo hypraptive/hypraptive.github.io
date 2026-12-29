@@ -4,6 +4,8 @@ title:  "No-Code Image Classification with Azure Custom Vision"
 author: Ed
 date:   2020-09-06 18:00:00
 excerpt: "Initial experiments with Microsoft AI for the BearID Project through Microsoft's AI for Earth program. Creating an image classifier without writing any code using Microsoft Azure Custom Vision."
+categories: ["Cloud & Edge"]
+tags: [azure]
 ---
 ![Azure Computer Vision: Brooks Falls](/assets/ai-for-earth/cv-brooks.png)
 

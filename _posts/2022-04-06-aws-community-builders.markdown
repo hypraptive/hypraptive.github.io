@@ -4,6 +4,8 @@ title:  "AWS Community Builders"
 author: Ed
 date:   2022-04-06 12:00:00
 excerpt: "Announcing my involvement in the AWS Community Builders"
+categories: ["Cloud & Edge"]
+tags: [aws]
 ---
 ![CB Banner](/assets/aws-cb/cb-banner-ed.jpg)
 

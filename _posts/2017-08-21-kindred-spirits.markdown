@@ -4,6 +4,7 @@ title:  "Kindred Spirits"
 author: Ed
 date:   2017-08-21 16:00:00
 excerpt: "Our collaboration with the Brown Bear Research Network (BBRN)."
+categories: ["BearID Project", "Background"]
 ---
 
 <img align="right" src="/assets/BBRN.jpg" alt="Brown Bear Research Network">In April 2017, we joined the [WILDLABS.NET](https://www.wildlabs.net) community. Through an exchange of messages with the community manager, [Steph O'Donnell](https://www.wildlabs.net/users/stephodonnell), we learned about a researcher studying grizzly bears in British Columbia. Steph introduced us to [Melanie Clapham, Ph.D.](https://understandingbears.com/), founder and director of [The Brown Bear Research Network (BBRN)](http://bearresearch.org/).

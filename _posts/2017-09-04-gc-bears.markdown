@@ -4,6 +4,8 @@ title:  "The Bears of Glendale Cove, BC"
 author: Ed
 date:   2017-09-04 16:00:00
 excerpt: "An overview of the bear data we received from Glendale Cove via BBRN."
+categories: ["BearID Project", "Data"]
+tags: [datasets]
 ---
 
 ![Bears of Glendale Cove](/assets/glendale-cove/gc-collage.jpg)

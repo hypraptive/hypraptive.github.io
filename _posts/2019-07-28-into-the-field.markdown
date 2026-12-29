@@ -4,6 +4,7 @@ title:  "Into the Field"
 author: Ed
 date:   2019-07-28 20:00:00
 excerpt: "The computer science team visits the field."
+categories: ["BearID Project", "Background"]
 ---
 In June, Mary and I had the opportunity to meet up with Melanie at her main field site, [Knight Inlet Lodge](https://www.grizzlytours.com/). The lodge is [located](https://www.google.com/maps/place/Knight+Inlet+Grizzly+Bear+viewing/@50.7914484,-134.6958037,5z/data=!4m5!3m4!1s0x547cd23d246896c3:0xbc93e452b908a230!8m2!3d50.6767362!4d-125.7253013) in Glendale Cove, along the Knight Inlet in southwest British Columbia. We stayed at the lodge for 3 days and 2 nights (June 17-19) to sync up with Melanie on the BearID Project, to visit some of the camera trap installations, and to see some brown bears!
 

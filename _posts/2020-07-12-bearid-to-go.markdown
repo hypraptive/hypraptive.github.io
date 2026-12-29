@@ -4,6 +4,8 @@ title:  "BearID To Go"
 author: Ed
 date:   2020-07-14 20:00:00
 excerpt: "Deploying BearID to laptops using Docker."
+categories: ["BearID Project", "Deployment"]
+tags: [docker]
 ---
 ![Amber](/assets/bearid-to-go/amber-header.png)
 

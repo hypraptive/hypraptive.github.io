@@ -4,6 +4,7 @@ title:  "The Bears of Brooks River"
 author: Ed
 date:   2017-01-06 14:00:00
 excerpt: "Why the bears of Brooks River and who are they?"
+categories: ["BearID Project", "Background"]
 ---
 As discussed in a previous post titled [Guilty Pleasures](/2017/01/04/guilty-pleasures.html), we will attempt to develop an application which can identify bears. We don't want to simply identify if a bear is in a photo, but rather **which** individual bear is present. Since we frequently watch the [Brooks Falls Live Cam](http://explore.org/live-cams/player/brown-bear-salmon-cam-brooks-falls), we will focus our efforts on the brown bears (Ursus arctos) present in the [Brooks River](https://www.nps.gov/katm/planyourvisit/brooks-camp.htm) area of [Katmai National Park](https://www.nps.gov/katm).
 

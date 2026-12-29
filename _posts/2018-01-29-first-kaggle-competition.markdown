@@ -4,6 +4,8 @@ title:  "First Kaggle Competition"
 author: Ed
 date:   2018-01-29 16:00:00
 excerpt: "Our first Kaggle competition: the Statoil/C-CORE Iceberg Classifier Challenge. Our experiences and lessons learned"
+categories: ["Deep Learning"]
+tags: [kaggle]
 ---
 In addition to the [BearID project](/bearid-project/), we have been learning about neural networks and machine learning through online courses, videos, blogs, etc. To help cement some of the concepts we learn, we need to apply them. In one of the online courses [fast.ai's Practical Deep Learning For Coders, Part 1](http://course.fast.ai/), we were introduced to [Kaggle](https://www.kaggle.com/).
 

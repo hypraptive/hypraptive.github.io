@@ -4,6 +4,7 @@ title:  "Bear Necessities"
 author: Ed
 date:   2017-01-09 14:00:00
 excerpt: "How do we tell one bear from another, and can this help us train a computer to do so?"
+categories: ["BearID Project", "Background"]
 ---
 ### How Do We Identify the Bears?
 

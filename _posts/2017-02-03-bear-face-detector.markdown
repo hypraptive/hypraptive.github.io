@@ -4,6 +4,8 @@ title:  "Bear Face Detector"
 author: Ed
 date:   2017-02-03 16:00:00
 excerpt: "Using dlib's HOG based detector make our first working bear face detector."
+categories: ["BearID Project", "Models"]
+tags: [dlib]
 ---
 In the last post, [Find the Bears: dlib](/2017/02/02/find-the-bears-dlib.html), we introduced [Histogram of Oriented Gradients (HOG)](https://en.wikipedia.org/wiki/Histogram_of_oriented_gradients) and the [dlib](http://dlib.net/) toolkit. We went through installing and building dlib on a Linux Virtual Machine, then ran through a HOG based face detection example. Now we will try to build a detector for bear faces using the dlib [Train Object Detector](http://dlib.net/train_object_detector.cpp.html) command line tool example.
 

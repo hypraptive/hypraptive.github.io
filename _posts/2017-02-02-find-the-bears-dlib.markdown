@@ -4,6 +4,8 @@ title:  "Find the Bears: dlib"
 author: Ed
 date:   2017-02-02 16:00:00
 excerpt: "Looking for a quick and simple object detector we can train for bear faces, we give dlib's HOG based detector a try."
+categories: ["BearID Project", "Models"]
+tags: [dlib]
 ---
 Last time, in [Find the Bears: YOLO](/2017/01/29/find-the-bears-yolo.html), we talked about [transfer learning](http://cs231n.github.io/transfer-learning/) and [Region-based CNN](https://github.com/rbgirshick/rcnn) (or R-CNN). We also discussed our attempt to use [YOLO: Real-Time Object Detection](http://pjreddie.com/darknet/yolo/), but we were unable to train any models on our CPU-only computer (training was only supported on a GPU system). We decided to go back to the article that introduced us to the FaceNet pipeline, [Modern Face Recognition with Deep Learning](https://medium.com/@ageitgey/machine-learning-is-fun-part-4-modern-face-recognition-with-deep-learning-c3cffc121d78), and check out the face detection method described there. This method uses [Histogram of Oriented Gradients (HOG)](https://en.wikipedia.org/wiki/Histogram_of_oriented_gradients) from the [dlib](http://dlib.net/) toolkit.
 

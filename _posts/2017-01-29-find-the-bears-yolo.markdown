@@ -4,6 +4,8 @@ title:  "Find the Bears: YOLO"
 author: Ed
 date:   2017-01-29 16:00:00
 excerpt: "Getting our feet wet by developing an object detector to detect bear faces. We start with the idea of Transfer Learning and try out a real-time object detection system called YOLO."
+categories: ["BearID Project", "Models"]
+tags: [yolo]
 ---
 In the last post, [FaceNet for Bears](/2017/01/21/facenet-for-bears.html), we described a face recognition pipeline inspired by the article, [Modern Face Recognition with Deep Learning](https://medium.com/@ageitgey/machine-learning-is-fun-part-4-modern-face-recognition-with-deep-learning-c3cffc121d78). The first stage of the pipeline is *"Find the Face"*. In our case we need to train an object detector to find and locate bear faces in images. The goal is to be able to input an image to the detector and have it output the location (as a bounding box) of each bear face it detects.
 

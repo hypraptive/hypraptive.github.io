@@ -4,6 +4,8 @@ title:  "The Many Faces of Brooks Falls"
 author: Ed
 date:   2017-08-14 16:00:00
 excerpt: "An overview of the bear data we have from Brooks Falls."
+categories: ["BearID Project", "Data"]
+tags: [datasets]
 ---
 
 So far we have put together a data set of approximately 1100 bear face chips, all from Brooks Falls bears. The face chips were extracted from photos from the following sources:

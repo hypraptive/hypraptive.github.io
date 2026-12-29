@@ -4,6 +4,7 @@ title:  "BearID 1.0"
 author: Ed
 date:   2017-03-30 16:00:00
 excerpt: "Our first cut at an end-to-end bear identifier."
+categories: ["BearID Project", "Models"]
 ---
 ![Bear Face Chips](/assets/hipster-bears/images-front-chip.jpg){: figure }
 

@@ -4,6 +4,7 @@ title:  "Seeing in 3D"
 author: Ed
 date:   2018-02-22 12:00:00
 excerpt: "Exploring the real world with 3D vision"
+categories: ["Deep Learning"]
 ---
 Between the [BearID project](/bearid-project/) and [Kaggle competitions](/2018/01/29/first-kaggle-competition.html), most of our efforts have been focused on 2-dimensional images. In fact, most of the deep learning advancements in visual perception are based on 2D image sets such as [ImageNet](http://www.image-net.org/). But the real world is 3-dimensional. How can machines perceive the world in 3D?
 
