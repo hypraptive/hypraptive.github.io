@@ -7,7 +7,7 @@ excerpt: "How I used Kiro to compare options for updating this blog, settle on C
 categories: ["Blog"]
 tags: [jekyll, kiro, chirpy, github]
 ---
-This blog started in 2017 on [Jekyll](https://jekyllrb.com/) and [GitHub Pages](https://pages.github.com/) with the default Minima theme, and it has barely changed since. I wanted a better look and some features for technical writing, and I wanted to know if this was the time to move to something on AWS. I used [Kiro](https://kiro.dev/) to work through the options and then to do the move. This post covers how that went.
+I started a technical blog at [www.hypraptive.com](https://www.hypraptive.com/) in 2017 on [Jekyll](https://jekyllrb.com/) and [GitHub Pages](https://pages.github.com/) with the default Minima theme, and it has barely changed since. I wanted a better look and some features for technical writing, and I wanted to know if this was the time to move to something on AWS. I used [Kiro](https://kiro.dev/) to work through the options and then to do the move. This post covers how that went.
 
 ![The old hypraptive blog on the Minima theme](/assets/moving-to-chirpy/old-blog-minima.png)
 _The old blog on the Minima theme_
@@ -22,7 +22,7 @@ The conversation then widened, and Kiro adjusted the plan each time:
 * **Amplify Gen 3.** I mentioned a newer generation of Amplify. Kiro had not heard of it, so it searched the web, found that it had just become generally available, and read some of the early write-ups. Its summary was that Gen 3 is aimed at full-stack apps, and that I could not confirm from those articles that it handled a Jekyll site with two custom domains. I filed that away for later.
 * **Hugo and Astro.** I asked about them as well. Both are good, but moving the existing posts would be more work, so we stayed with Jekyll.
 
-I ended up with Chirpy on Jekyll, hosted on GitHub Pages at `www.hypraptive.com`, with DNS on Cloudflare. It is the simplest option, it costs nothing, and the existing URLs keep working. Amplify stays an option for a future project that needs a backend.
+I ended up with Chirpy on Jekyll, hosted on GitHub Pages at `www.hypraptive.com`, with DNS on Cloudflare. It is the simplest option, it costs nothing, and the existing URLs keep working.
 
 ### Porting the blog
 ![The new hypraptive blog on the Chirpy theme](/assets/moving-to-chirpy/new-blog-chirpy.png)
@@ -53,4 +53,4 @@ I pushed the branch, switched the Pages source to GitHub Actions, and Kiro merge
 ### How it went with Kiro
 I made the decisions: which theme, which hosting, what to keep, what the pages should look like. Kiro did the comparison, the research, the porting and the checking, and it told me when it was unsure, for example about Amplify Gen 3. It also needed corrections, as the two problems above show. The whole move took one long conversation, and the work is saved as ordinary commits in the repository.
 
-If you have a Jekyll blog that is due for an update, Chirpy is worth a look.
+If you have a Jekyll blog that is due for an update, Chirpy is worth a look and Kiro can do the work!
