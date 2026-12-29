@@ -9,6 +9,9 @@ tags: [jekyll, kiro, chirpy, github]
 ---
 This blog started in 2017 on [Jekyll](https://jekyllrb.com/) and [GitHub Pages](https://pages.github.com/) with the default Minima theme, and it has barely changed since. I wanted a better look and some features for technical writing, and I wanted to know if this was the time to move to something on AWS. I used [Kiro](https://kiro.dev/) to work through the options and then to do the move. This post covers how that went.
 
+![The old hypraptive blog on the Minima theme](/assets/moving-to-chirpy/old-blog-minima.png)
+_The old blog on the Minima theme_
+
 ### Exploring the options
 I started with a broad question: should I update to a newer theme like [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy), or build a new blog on [AWS Amplify](https://aws.amazon.com/amplify/)? Kiro compared the two for a blog that is mostly static technical content. Its recommendation was to stay on Jekyll and GitHub Pages and change the theme. Chirpy already has code blocks with copy buttons, a table of contents, search, categories and tags. Amplify is built for apps that need accounts, data and APIs, and a blog needs very little of that.
 
@@ -22,6 +25,9 @@ The conversation then widened, and Kiro adjusted the plan each time:
 I ended up with Chirpy on Jekyll, hosted on GitHub Pages at `www.hypraptive.com`, with DNS on Cloudflare. It is the simplest option, it costs nothing, and the existing URLs keep working. Amplify stays an option for a future project that needs a backend.
 
 ### Porting the blog
+![The new hypraptive blog on the Chirpy theme](/assets/moving-to-chirpy/new-blog-chirpy.png)
+_The new blog on Chirpy_
+
 Kiro did the port on a new branch so the live site stayed untouched. It started from the Chirpy starter template and made these changes:
 
 * Kept the old post URLs, such as `/2017/01/03/deep-learning.html`, so existing links still work.
