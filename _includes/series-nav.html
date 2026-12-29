@@ -1,0 +1,45 @@
+{% comment %}
+  Shows the parts of a series on each post that sets `series` in its front matter.
+  Front matter:  series: bearcam-companion   series_order: 2
+  Optional display name and description: _data/series.yml
+{% endcomment %}
+{% if page.series %}
+  {% assign series_posts = site.posts | where: 'series', page.series | sort: 'series_order' %}
+  {% assign series_info = site.data.series[page.series] %}
+  {% assign series_title = series_info.title | default: page.series %}
+  {% assign series_total = series_posts | size %}
+  {% assign prev_post = nil %}
+  {% assign next_post = nil %}
+  {% assign current_part = 0 %}
+  {% for sp in series_posts %}
+    {% if sp.url == page.url %}
+      {% assign current_part = forloop.index %}
+      {% assign prev_index = forloop.index0 | minus: 1 %}
+      {% assign next_index = forloop.index0 | plus: 1 %}
+      {% unless forloop.first %}{% assign prev_post = series_posts[prev_index] %}{% endunless %}
+      {% unless forloop.last %}{% assign next_post = series_posts[next_index] %}{% endunless %}
+    {% endif %}
+  {% endfor %}
+  <blockquote class="prompt-info series-nav">
+    <p>
+      <strong>Series: <a href="{{ '/series/' | relative_url }}#{{ page.series | slugify }}">{{ series_title }}</a></strong>
+      (part {{ current_part }} of {{ series_total }})
+    </p>
+    <ol>
+      {% for sp in series_posts %}
+        {% if sp.url == page.url %}
+          <li><strong>{{ sp.title }}</strong> (this post)</li>
+        {% else %}
+          <li><a href="{{ sp.url | relative_url }}">{{ sp.title }}</a></li>
+        {% endif %}
+      {% endfor %}
+    </ol>
+    {% if prev_post or next_post %}
+      <p>
+        {% if prev_post %}&larr; <a href="{{ prev_post.url | relative_url }}">Previous: {{ prev_post.title }}</a>{% endif %}
+        {% if prev_post and next_post %}&nbsp;|&nbsp;{% endif %}
+        {% if next_post %}<a href="{{ next_post.url | relative_url }}">Next: {{ next_post.title }}</a> &rarr;{% endif %}
+      </p>
+    {% endif %}
+  </blockquote>
+{% endif %}

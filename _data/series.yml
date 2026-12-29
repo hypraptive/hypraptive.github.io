@@ -1,0 +1,7 @@
+# Display names and descriptions for post series.
+# Posts join a series with this front matter:
+#   series: bearcam-companion
+#   series_order: 1
+bearcam-companion:
+  title: BearCam Companion
+  description: Building the BearCam Companion app.

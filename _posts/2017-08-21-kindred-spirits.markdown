@@ -6,7 +6,7 @@ date:   2017-08-21 16:00:00
 excerpt: "Our collaboration with the Brown Bear Research Network (BBRN)."
 ---
 
-<img align="right" src="/assets/BBRN.jpg">In April 2017, we joined the [WILDLABS.NET](https://www.wildlabs.net) community. Through an exchange of messages with the community manager, [Steph O'Donnell](https://www.wildlabs.net/users/stephodonnell), we learned about a researcher studying grizzly bears in British Columbia. Steph introduced us to [Melanie Clapham, Ph.D.](https://understandingbears.com/), founder and director of [The Brown Bear Research Network (BBRN)](http://bearresearch.org/).
+<img align="right" src="/assets/BBRN.jpg" alt="Brown Bear Research Network">In April 2017, we joined the [WILDLABS.NET](https://www.wildlabs.net) community. Through an exchange of messages with the community manager, [Steph O'Donnell](https://www.wildlabs.net/users/stephodonnell), we learned about a researcher studying grizzly bears in British Columbia. Steph introduced us to [Melanie Clapham, Ph.D.](https://understandingbears.com/), founder and director of [The Brown Bear Research Network (BBRN)](http://bearresearch.org/).
 
 The BBRN is a multi-disciplinary group made up of international biologists, naturalists and eco-tourism operators. Their mission is to fund and facilitate innovative and progressive research on brown (grizzly) bears in British Columbia. They had a similar idea for a software tool which can recognize individual brown bears from photos and camera trap footage.
 

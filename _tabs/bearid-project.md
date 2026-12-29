@@ -1,5 +1,7 @@
 ---
 layout: page
+icon: fas fa-paw
+order: 5
 title: BearID Project
 permalink: /bearid-project/
 ---
@@ -16,7 +18,7 @@ It was a good start, but we still needed more data to improve accuracy.
 
 ![BearID Project](/assets/BearID-Project-Logo.png)
 
-<img align="right" src="/assets/BBRN.jpg">We joined forces with The Brown Bear Research Network (BBRN) to form a registered British Columbia Society (not-for-profit corporation) called [BearID Project](http://bearresearch.org/). Together we are developing a new technology which can be used to assess and monitor populations, providing wildlife researchers with a new methodology to survey bears in the wild. Hypraptive provides the computer science and deep learning experience and the BBRN provides brown bear expertise and connections to the bear viewing community. As well as being a vital research tool, the ability to automatically and confidently recognize individual bears has huge potential for public engagement in bear conservation.
+<img align="right" src="/assets/BBRN.jpg" alt="Brown Bear Research Network">We joined forces with The Brown Bear Research Network (BBRN) to form a registered British Columbia Society (not-for-profit corporation) called [BearID Project](http://bearresearch.org/). Together we are developing a new technology which can be used to assess and monitor populations, providing wildlife researchers with a new methodology to survey bears in the wild. Hypraptive provides the computer science and deep learning experience and the BBRN provides brown bear expertise and connections to the bear viewing community. As well as being a vital research tool, the ability to automatically and confidently recognize individual bears has huge potential for public engagement in bear conservation.
 
 Read more about how this collaboration came to be in our post: [Kindred Spirits](/2017/08/21/kindred-spirits.html).
 
