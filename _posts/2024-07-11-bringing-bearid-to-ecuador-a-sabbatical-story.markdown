@@ -6,6 +6,7 @@ date: 2024-07-11 12:00:00
 excerpt: "A four-week sabbatical in Ecuador, working with the Universidad San Francisco de Quito on Andean bears, camera traps and a biodiversity server."
 categories: ["BearID Project", "Field Work"]
 tags: [ecuador, sabbatical, camera-traps, arm, ampere]
+canonical_url: "https://www.linkedin.com/pulse/bringing-bearid-ecuador-sabbatical-story-ed-miller-tkh5c/"
 ---
 One of the many perks of working at [Arm](https://www.linkedin.com/company/arm) is the sabbatical program. This is described on the [Life at Arm page](https://careers.arm.com/life-at-arm) as:
 
