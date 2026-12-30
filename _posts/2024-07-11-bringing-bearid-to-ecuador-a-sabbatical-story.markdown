@@ -8,6 +8,8 @@ categories: ["BearID Project", "Field Work"]
 tags: [ecuador, sabbatical, camera-traps, arm, ampere]
 canonical_url: "https://www.linkedin.com/pulse/bringing-bearid-ecuador-sabbatical-story-ed-miller-tkh5c/"
 ---
+![An Andean bear at a camera trap, with a box around its face labeled "Who am I?"](/assets/bringing-bearid-to-ecuador/00-cover-andean-bear-who-am-i.jpg)
+
 One of the many perks of working at [Arm](https://www.linkedin.com/company/arm) is the sabbatical program. This is described on the [Life at Arm page](https://careers.arm.com/life-at-arm) as:
 
 > After four years of working with us, you can take an extended paid four-week sabbatical to really hit pause or pursue a passion project.
